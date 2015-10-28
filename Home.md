@@ -1,1 +1,1 @@
-[This content for this page has moved](http://doc.orbeon.com/)
+[The content for this page has moved](http://doc.orbeon.com/)
