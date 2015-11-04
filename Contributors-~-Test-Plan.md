@@ -1,1 +1,1 @@
-http://doc.orbeon.com/contributors/test-plan.html
+[The content for this page has moved](http://doc.orbeon.com/contributors/test-plan.html)
