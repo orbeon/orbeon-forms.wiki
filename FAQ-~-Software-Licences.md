@@ -1,0 +1,1 @@
+[The content for this page has moved](http://doc.orbeon.com/faq/licensing.html)
