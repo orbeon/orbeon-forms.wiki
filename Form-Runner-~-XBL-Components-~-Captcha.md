@@ -1,1 +1,1 @@
-[The content for this page has moved]http://doc.orbeon.com/form-runner/component/captcha.html
+[The content for this page has moved](http://doc.orbeon.com/form-runner/component/captcha.html)
