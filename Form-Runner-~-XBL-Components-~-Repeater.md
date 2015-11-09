@@ -1,5 +1,1 @@
-> [[Home]] ▸ Form Runner ▸ [[XBL Components|Form Runner ~ XBL Components]]
-
-## What it does
-
-TODO
+[The content for this page has moved](http://doc.orbeon.com/form-runner/component/repeater.html)
