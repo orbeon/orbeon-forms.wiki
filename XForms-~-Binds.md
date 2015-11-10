@@ -1,1 +1,1 @@
-[The content for this page has moved](http://doc.orbeon.com/xforms/xbl/bindings.html)
+[The content for this page has moved](http://doc.orbeon.com/xforms/binds.html)
