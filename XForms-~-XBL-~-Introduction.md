@@ -1,1 +1,1 @@
-[This content for this page has moved](http://doc.orbeon.com/xforms/xbl/README.html)
+[This content for this page has moved](http://doc.orbeon.com/xforms/xbl/index.html)
