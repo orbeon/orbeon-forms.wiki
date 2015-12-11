@@ -1,1 +1,1 @@
-[This documentation has moved](http://doc.orbeon.com/form-runner/advanced/buttons-and-processes.html).
+[This documentation has moved](http://doc.orbeon.com/form-runner/advanced/buttons-and-processes/index.html).
